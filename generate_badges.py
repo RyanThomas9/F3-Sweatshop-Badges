@@ -1,7 +1,7 @@
 """Stamp the year onto the 100 / 200 / 300 Club annual badges.
 
 Reads annual/{100,200,300}-club-template.png (artwork with a blank ribbon)
-and writes annual/{threshold}-club-{year}.png for 2020 through 2040.
+and writes annual/{threshold}-club-{year}.png for 2015 through 2040.
 """
 
 import math
@@ -14,7 +14,7 @@ ANNUAL = BASE / "annual"
 FONT = str(BASE / "fonts" / "BarlowSemiCondensed-ExtraBold.ttf")
 
 THRESHOLDS = (100, 200, 300)
-YEARS = range(2020, 2041)
+YEARS = range(2015, 2041)
 
 # Centre of the blank ribbon in each template, in template pixels.
 RIBBON_CENTRES = {100: (259.5, 443.9), 200: (255.9, 443.0), 300: (253.3, 443.0)}
